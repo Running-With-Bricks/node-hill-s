@@ -499,7 +499,7 @@ export class Game extends EventEmitter {
         this.on("newPacket", filterFunction)
 
         return {
-            disconnect: () => this.off("newPacket", filterFunction)
+            disconnect: (): this => this.off("newPacket", filterFunction)
         }
     }
 
