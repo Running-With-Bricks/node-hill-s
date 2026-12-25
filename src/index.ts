@@ -119,7 +119,7 @@ export interface VM_GLOBALS {
     util: Utilities
 
     /**
-     * A promisified version of setTimeout, useful for writing timeouts syncronously.
+     * A promisified version of setTimeout, useful for writing timeouts synchronously.
      * @global
      * @example
      * ```js

@@ -106,7 +106,7 @@ export default class Tool extends EventEmitter {
         }
     }
 
-    /** Completely destroys the tool, unequips it from all players, deletes it from their inventroy, and removes it from Game.world.tools. */
+    /** Completely destroys the tool, unequips it from all players, deletes it from their inventory, and removes it from Game.world.tools. */
     async destroy() {
         for (const player of Game.players) {
             // Fire tool unequipped to player
