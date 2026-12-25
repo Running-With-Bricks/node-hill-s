@@ -31,7 +31,7 @@ export interface World {
     teams: Array<Team>,
     /** An object containing various environment properties. */
     environment: Environment,
-    /** An array containg all the bricks in the game. */
+    /** An array containing all the bricks in the game. */
     bricks: Array<Brick>,
     /** An array containing bricks, when a player respawns it will choose a random position from a brick in this array. */
     spawns: Array<Brick>,
@@ -146,7 +146,7 @@ export class Game extends EventEmitter {
     static readonly chatted = GameEvents.Chatted
 
     /** 
-   * If a `Game.on("chat")` listener is added, any time the game recieves a chat message, it will be emitted data to this listener, and
+   * If a `Game.on("chat")` listener is added, any time the game receives a chat message, it will be emitted data to this listener, and
    * the actual packet for sending the chat will not be sent.
    * 
    * You can use this to intercept chat messages, and then transform them to whatever, and then call `Game.messageAll`.
